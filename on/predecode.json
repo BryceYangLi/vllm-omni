@@ -1,0 +1,18 @@
+{
+  "device": 0,
+  "before": {
+    "driver_free_bytes": 7566286848,
+    "total_bytes": 65452113920,
+    "allocated_bytes": 46900390400,
+    "reserved_bytes": 56266588160
+  },
+  "after": {
+    "driver_free_bytes": 16760283136,
+    "total_bytes": 65452113920,
+    "allocated_bytes": 46900390400,
+    "reserved_bytes": 47072673792
+  },
+  "driver_gain_bytes": 9193996288,
+  "elapsed_ns": 599949412,
+  "timestamp_ns": 1798082638372543229
+}

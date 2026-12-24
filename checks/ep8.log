@@ -1,0 +1,8 @@
+EP8 rank=0 real=True tokens=15127 relative_L2=3.576585731934756e-05
+EP8 rank=1 real=True tokens=15127 relative_L2=3.526540967868641e-05
+EP8 rank=2 real=True tokens=15126 relative_L2=3.638010093709454e-05
+EP8 rank=3 real=True tokens=15126 relative_L2=3.738763916771859e-05
+EP8 rank=4 real=True tokens=15126 relative_L2=3.5827622923534364e-05
+EP8 rank=5 real=True tokens=15126 relative_L2=3.63885446859058e-05
+EP8 rank=6 real=False tokens=15126 relative_L2=3.639189526438713e-05
+EP8 rank=7 real=False tokens=15126 relative_L2=3.5195964301237836e-05

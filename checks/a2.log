@@ -1,0 +1,4 @@
+collected 18 items / 9 deselected / 9 selected
+tests/diffusion/models/magi2/test_npu_moe.py ........                    [ 88%]
+tests/diffusion/models/magi2/test_npu_swiglu7.py .                       [100%]
+================= 9 passed, 9 deselected, 15 warnings in 4.95s =================

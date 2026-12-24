@@ -1,0 +1,6 @@
+# request 2026-12-24T02:42:18+00:00
+# sample=sample_000 kind=i2va res=540p size=896x512 steps=100 seed=42 port=18493
+HTTP=200
+TIME_TOTAL=1438.824588
+SIZE_DOWNLOAD=4864052
+curl_rc=0 wall_seconds=1439 finished=2026-12-24T03:06:17+00:00

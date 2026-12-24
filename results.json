@@ -1,0 +1,172 @@
+{
+  "off": {
+    "http_s": 1438.824588,
+    "denoise_rank0_s": 1296.594476807,
+    "max_allocated_GiB": 53.66657209396362,
+    "sha256": "1902999895491ad15e283f0e3cbbdf171c1e7dac8961eaf3723989bd54a216b0",
+    "streams": {
+      "video": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 896,
+        "height": 512,
+        "avg_frame_rate": "25/2",
+        "start_time": "0.000000",
+        "duration": "10.000000",
+        "nb_frames": "125",
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "vendor_id": "[0][0][0][0]"
+        }
+      },
+      "audio": {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "10.000000",
+        "nb_frames": "432",
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler",
+          "vendor_id": "[0][0][0][0]"
+        }
+      }
+    },
+    "alignment": {
+      "video": {
+        "start_s": 0.0,
+        "decoded_end_s": 10.0,
+        "max_gap_or_overlap_ms": 1.7069679003611782e-12,
+        "decoded_frames": 125
+      },
+      "audio": {
+        "start_s": 0.0,
+        "decoded_end_s": 10.007799954648526,
+        "max_gap_or_overlap_ms": 0.0009546485268650817,
+        "decoded_frames": 431
+      },
+      "audio_minus_video_start_ms": 0.0,
+      "audio_minus_video_end_ms": 7.7999546485258975
+    }
+  },
+  "on": {
+    "http_s": 902.449491,
+    "denoise_rank0_s": 761.467032522,
+    "max_allocated_GiB": 51.49062442779541,
+    "sha256": "a175c45523e9d12285c92e559bdffcf48e89a9ca520972e73bfef2a12cea161b",
+    "streams": {
+      "video": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 896,
+        "height": 512,
+        "avg_frame_rate": "25/2",
+        "start_time": "0.000000",
+        "duration": "10.000000",
+        "nb_frames": "125",
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "vendor_id": "[0][0][0][0]"
+        }
+      },
+      "audio": {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "10.000000",
+        "nb_frames": "432",
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler",
+          "vendor_id": "[0][0][0][0]"
+        }
+      }
+    },
+    "alignment": {
+      "video": {
+        "start_s": 0.0,
+        "decoded_end_s": 10.0,
+        "max_gap_or_overlap_ms": 1.7069679003611782e-12,
+        "decoded_frames": 125
+      },
+      "audio": {
+        "start_s": 0.0,
+        "decoded_end_s": 10.007799954648526,
+        "max_gap_or_overlap_ms": 0.0009546485268650817,
+        "decoded_frames": 431
+      },
+      "audio_minus_video_start_ms": 0.0,
+      "audio_minus_video_end_ms": 7.7999546485258975
+    }
+  },
+  "http_speedup": 1.5943547005668377,
+  "denoise_speedup": 1.7027585193184833,
+  "psnr_db": 29.91337,
+  "ssim": 0.929393,
+  "pcm_snr_db": 12.587180234581027,
+  "pcm_values": 882688
+}

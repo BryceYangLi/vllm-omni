@@ -1,0 +1,5 @@
+mh_moe.py 2.10.0+cpu 2.10.0.post4
+121010 2 256 256 6 1280
+{"chunk": 0, "peak_bytes": 46514862592, "peak_GiB": 43.32034158706665}
+{"chunk": 16384, "peak_bytes": 7383153664, "peak_GiB": 6.876097679138184}
+equal True
